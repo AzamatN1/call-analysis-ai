@@ -1,0 +1,146 @@
+[
+  {
+    "id": "c1",
+    "customer_name": "Алексей Смирнов",
+    "duration": 125,
+    "sentiment": "positive",
+    "date": "2023-10-25T10:30:00Z",
+    "summary": "Клиент доволен скоростью доставки, поблагодарил курьера."
+  },
+  {
+    "id": "c2",
+    "customer_name": "Мария Иванова",
+    "duration": 450,
+    "sentiment": "neutral",
+    "date": "2023-10-25T11:15:00Z",
+    "summary": "Уточнение деталей тарифа 'Профессиональный'. Вопрос решен."
+  },
+  {
+    "id": "c3",
+    "customer_name": "Виктор Цой",
+    "duration": 300,
+    "sentiment": "positive",
+    "date": "2023-10-25T14:45:00Z",
+    "summary": "Запрос на интеграцию API. Переведен на техподдержку."
+  },
+  {
+    "id": "c4",
+    "customer_name": "Елена Соколова",
+    "duration": 240,
+    "sentiment": "positive",
+    "date": "2023-10-25T16:20:00Z",
+    "summary": "Запрос на расширение лицензии для команды."
+  },
+  {
+    "id": "c5",
+    "customer_name": "Дмитрий Петров",
+    "duration": 890,
+    "sentiment": "negative",
+    "date": "2023-10-24T09:45:00Z",
+    "summary": "Жалоба на сбой в работе приложения после обновления."
+  },
+  {
+    "id": "c6",
+    "customer_name": "Анна Каренина",
+    "duration": 120,
+    "sentiment": "neutral",
+    "date": "2023-10-24T12:00:00Z",
+    "summary": "Узнавала статус возврата средств."
+  },
+  {
+    "id": "c7",
+    "customer_name": "Игорь Васильев",
+    "duration": 60,
+    "sentiment": "neutral",
+    "date": "2023-10-23T16:00:00Z",
+    "summary": "Ошибся номером, звонок завершен."
+  },
+  {
+    "id": "c8",
+    "customer_name": "Ольга Кузнецова",
+    "duration": 310,
+    "sentiment": "negative",
+    "date": "2023-10-23T11:30:00Z",
+    "summary": "Недовольство долгим ожиданием ответа оператора."
+  },
+  {
+    "id": "c9",
+    "customer_name": "Сергей Безруков",
+    "duration": 500,
+    "sentiment": "positive",
+    "date": "2023-10-23T10:00:00Z",
+    "summary": "Благодарность менеджеру Алине за помощь."
+  },
+  {
+    "id": "c10",
+    "customer_name": "Владимир Высоцкий",
+    "duration": 420,
+    "sentiment": "negative",
+    "date": "2023-10-23T14:15:00Z",
+    "summary": "Проблемы с доступом в личный кабинет."
+  },
+  {
+    "id": "c11",
+    "customer_name": "Михаил Круг",
+    "duration": 180,
+    "sentiment": "neutral",
+    "date": "2023-10-23T17:50:00Z",
+    "summary": "Вопрос по графику работы в праздники."
+  },
+  {
+    "id": "c12",
+    "customer_name": "Сергей Морозов",
+    "duration": 180,
+    "sentiment": "positive",
+    "date": "2023-10-22T15:45:00Z",
+    "summary": "Благодарность за быстрое решение технической проблемы."
+  },
+  {
+    "id": "c13",
+    "customer_name": "Анна Новикова",
+    "duration": 520,
+    "sentiment": "neutral",
+    "date": "2023-10-22T10:10:00Z",
+    "summary": "Консультация по настройке интеграции с CRM."
+  },
+  {
+    "id": "c14",
+    "customer_name": "Павел Федоров",
+    "duration": 1200,
+    "sentiment": "negative",
+    "date": "2023-10-21T13:20:00Z",
+    "summary": "Требование возврата средств из-за несоответствия описанию."
+  },
+  {
+    "id": "c15",
+    "customer_name": "Татьяна Волкова",
+    "duration": 290,
+    "sentiment": "positive",
+    "date": "2023-10-20T09:00:00Z",
+    "summary": "Подтверждение участия в вебинаре."
+  },
+  {
+    "id": "c16",
+    "customer_name": "Иван Дорн",
+    "duration": 150,
+    "sentiment": "positive",
+    "date": "2023-10-20T11:30:00Z",
+    "summary": "Не стеснялся спросить про скидки."
+  },
+  {
+    "id": "c17",
+    "customer_name": "Светлана Лобода",
+    "duration": 600,
+    "sentiment": "negative",
+    "date": "2023-10-20T15:00:00Z",
+    "summary": "Жалоба на качество связи."
+  },
+  {
+    "id": "c18",
+    "customer_name": "Григорий Лепс",
+    "duration": 45,
+    "sentiment": "neutral",
+    "date": "2023-10-19T18:00:00Z",
+    "summary": "Узнал, где находится офис, и повесил трубку."
+  }
+]
